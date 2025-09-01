@@ -1,0 +1,21 @@
+
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(180deg, #FF66B2, #FF7F50);
+  min-height: 100vh;
+  color: #fff;
+}
+#root {
+  padding: 2rem;
+  text-align: center;
+}
+h1 {
+  margin-bottom: 1rem;
+}
+.container {
+  background: rgba(255,255,255,0.2);
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
